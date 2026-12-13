@@ -1,25 +1,20 @@
-# Deterministic Python Data Validation & Financial Reconciliation
+# Python validation and reconciliation
 
-Read-only local Python pipelines that validate structured documents and financial exports into repeatable, color-coded Excel exception reports. Fixed-scope pilots, async written delivery, zero cloud uploads.
+![Local-only](./local-only.svg) ![Zero upload](./zero-upload.svg)
 
-## Live Interactive Demos
+I build read-only Python checks for orders, invoices and financial exports. The [demo hub](https://vl-automation.github.io/) uses synthetic examples. The CSV checker also works on files you select in your browser.
 
-All demos run on synthetic data and show real offline validation outputs.
-
-| Tool | What it checks | Live demo | Repository |
+| Task | Input | Output | Live Demo |
 |---|---|---|---|
-| **PDF Order vs Catalog Validator** | Structured PDF line items against a master SKU catalog (price, pack size, dimensions, unknown SKUs, malformed values) | [Open demo ↗](https://vl-automation.github.io/pdf-catalog-validator/) | [pdf-catalog-validator](https://github.com/vl-automation/pdf-catalog-validator) |
-| **Crypto Payout Reconciler** | Payroll/invoice registers against on-chain transfer exports (amount shortfalls, fee deltas, network/token/recipient mismatches, duplicates) | [Open demo ↗](https://vl-automation.github.io/crypto-payout-reconciler/) | [crypto-payout-reconciler](https://github.com/vl-automation/crypto-payout-reconciler) |
-| **AP 3-Way Match Validator** | Purchase orders, goods receipts, and supplier invoices before ERP posting (quantity/price variances, over-billing, missing receipts) | [Open demo ↗](https://vl-automation.github.io/ap-3way-match-validator/) | [ap-3way-match-validator](https://github.com/vl-automation/ap-3way-match-validator) |
-| **CSV Import Check for Koinly** | Browser-only pre-import validation for Universal CSV files (dates, missing currencies, decimal formats, column counts, duplicates) | [Open demo ↗](https://vl-automation.github.io/csv-import-check/) | [csv-import-check](https://github.com/vl-automation/csv-import-check) |
+| [Validate order lines](https://github.com/vl-automation/pdf-catalog-validator) | Structured PDF and SKU catalog | Excel report of price, pack size and dimension differences | [Check an order](https://vl-automation.github.io/pdf-catalog-validator/) |
+| [Reconcile payouts](https://github.com/vl-automation/crypto-payout-reconciler) | Payout register and wallet export | Excel summary, matched transfers and exceptions | [Compare transfers](https://vl-automation.github.io/crypto-payout-reconciler/) |
+| [Match supplier invoices](https://github.com/vl-automation/ap-3way-match-validator) | Purchase orders, goods receipts and invoices | Excel review queue for duplicates, missing receipts and excess charges | [Review invoices](https://vl-automation.github.io/ap-3way-match-validator/) |
+| [Check a CSV for Koinly](https://github.com/vl-automation/csv-import-check) | Universal CSV | In-browser list of header and row errors | [Try the CSV checker](https://vl-automation.github.io/csv-import-check/) |
 
-Also public: [release-monitor](https://github.com/vl-automation/release-monitor) — idempotent GitHub release tracker with SQLite state and Telegram alerts.
+## Fixed-scope pilots
 
-## How a pilot works
+For one document format or one closed month, send synthetic rows or redacted headers and an example of the expected output. I deliver the script, sample report and instructions in writing over an agreed weekend.
 
-- **Scope:** One document format or one closed month of transactions, delivered as a standalone Python script + Excel exception workbook.
-- **Inputs to start:** Synthetic sample rows or anonymized column headers with one expected output example — no production credentials or wallet keys required.
-- **Execution:** Runs locally in read-only mode on your exports; source files and systems are never modified, and no data is uploaded to third-party clouds.
-- **Delivery:** Async in writing, fixed scope, verified against agreed acceptance cases.
+**Contact** [fishvl858@gmail.com](mailto:fishvl858@gmail.com)
 
-**Contact:** [fishvl858@gmail.com](mailto:fishvl858@gmail.com?subject=Validation%20pilot%20inquiry)
+Also available · [GitHub release monitor](https://github.com/vl-automation/release-monitor) with SQLite state and Telegram alerts.
