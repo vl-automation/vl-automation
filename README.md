@@ -17,4 +17,4 @@ For one document format or one closed month, send synthetic rows or redacted hea
 
 **Contact** [fishvl858@gmail.com](mailto:fishvl858@gmail.com)
 
-Also available · [GitHub release monitor](https://github.com/vl-automation/release-monitor) with SQLite state and Telegram alerts.
+Also available · [3 deterministic n8n workflow templates](https://github.com/vl-automation/n8n-templates) (3-way AP match, crypto payout reconciler, supplier catalog validator) · [GitHub release monitor](https://github.com/vl-automation/release-monitor) with SQLite state and Telegram alerts.
