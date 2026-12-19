@@ -1,6 +1,6 @@
 # Python validation and reconciliation
 
-![Local-only](./local-only.svg) ![Zero upload](./zero-upload.svg)
+![Local-only](./local-only.svg) ![Local Browser · No File Uploads](./no-file-uploads.svg)
 
 I build read-only Python checks for orders, invoices and financial exports. The [demo hub](https://vl-automation.github.io/) uses synthetic examples. The CSV checker also works on files you select in your browser.
 
