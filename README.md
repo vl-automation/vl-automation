@@ -13,8 +13,8 @@ I build read-only Python checks for orders, invoices and financial exports. The 
 
 ## Fixed-scope pilots
 
-For one document format or one closed month, send synthetic rows or redacted headers and an example of the expected output. I deliver the script, sample report and instructions in writing over an agreed weekend.
+For one agreed format or reporting period, I deliver a static Excel exception report with traceable source rows. My underlying scripts, libraries and reusable tools remain with me. Communication and delivery are asynchronous.
 
 **Contact** [fishvl858@gmail.com](mailto:fishvl858@gmail.com)
 
-Also available · [3 deterministic n8n workflow templates](https://github.com/vl-automation/n8n-templates) (3-way AP match, crypto payout reconciler, supplier catalog validator) · [GitHub release monitor](https://github.com/vl-automation/release-monitor) with SQLite state and Telegram alerts.
+Also available · [4 deterministic n8n workflow templates](https://github.com/vl-automation/n8n-templates) (3-way AP match, crypto payout reconciler, supplier catalog validator, and Koinly Universal CSV validator `universal_csv_koinly_validator_workflow.json`) · [GitHub release monitor](https://github.com/vl-automation/release-monitor) with SQLite state and Telegram alerts.
