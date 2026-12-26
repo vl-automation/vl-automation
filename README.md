@@ -2,7 +2,9 @@
 
 I’m Vladimir Finichev. I combine industrial steel laboratory experience in metallography with Python and Excel automation. I compare documents and exports, then trace each discrepancy to a source page or row.
 
-**[Explore the live MillCert register](https://vl-automation.github.io/#register)** · [Request a scope check](mailto:fishvl858@gmail.com?subject=MillCert%20scope%20check)
+**[Explore the live MillCert register](https://vl-automation.github.io/#register)**
+
+Synthetic demonstration — fictional data
 
 ## Independent document and data verification
 
@@ -11,18 +13,14 @@ I’m Vladimir Finichev. I combine industrial steel laboratory experience in met
 - **[Supplier catalogs](https://vl-automation.github.io/pdf-catalog-validator/)** — check SKU, unit price, pack size and dimensions before import.
 - **Marketplace data** — reconcile Amazon, Shopify and TikTok Shop settlements or review FBA and 3PL inventory by SKU and location.
 
-## Report packages
+## Review scope
 
-| Package | Scope | USD |
-| --- | --- | --- |
-| Standard Pilot | Up to 15 digital MTCs within 30 pages total, or one agreed set of exports. One report in 1–2 business days after funding and complete inputs. | $200 |
-| Extended | One batch of up to 40 MTCs with agreed page limit and delivery date. | $350–$500 |
-| Monthly B2B Retainer | A defined number of reports with written volume caps and delivery dates. | $500–$1,200/mo |
+Recurring documentation support — agreed monthly batches of material certificates and discrepancy reports. Scope, volume, deliverables and deadlines confirmed separately for each period.
 
-Remote, async by email. Start with field names, document counts and matching rules only. Please keep confidential files and personal data out of the initial inquiry. No ERP or bank access is needed.
+Start with field names, document counts and matching rules only. Please keep confidential files and personal data out of the initial inquiry. No ERP or bank access is needed.
 
-The client receives a static Excel register or agreed PDF report. My scripts, libraries and methods stay with me. Civilian projects only, subject to counterparty and end-use review.
+MillCert findings are documented in a static Excel discrepancy register. My scripts, libraries and methods stay with me. Civilian / non-military industrial applications only. Each project requires counterparty and end-use checks. No equivalence between EN 10204, ASTM, and GB/T standards is assumed.
 
 This service is limited to an independent documentary comparison of customer-provided records and delivery of an Excel discrepancy register. It does not constitute physical inspection, accredited third-party assessment, EN 10204 Type 3.2 certification or verification of authenticity or origin. Material acceptance, fitness for purpose and structural safety remain the responsibility of the designated competent parties.
 
-[fishvl858@gmail.com](mailto:fishvl858@gmail.com)
+Scope, turnaround, and commercial terms are provided upon request via fishvl858@gmail.com.
